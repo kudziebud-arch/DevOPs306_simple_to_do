@@ -1,0 +1,12 @@
+DevOps306&linksection
+cd d/foldername
+git init
+git status
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/USERNAME/todo_app.git
+git branch -M main
+git push -u origin main
+git status
+https://github.com/kudziebud-arch/DevOPs306_simple_to_do.git
+D:\Downloads\todo_app
